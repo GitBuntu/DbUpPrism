@@ -1,0 +1,61 @@
+# Build results
+bin/
+obj/
+dist/
+*.dll
+*.exe
+*.pdb
+*.cache
+*.nuget.props
+*.nuget.targets
+
+# Visual Studio cache/options
+.vs/
+.vscode/
+*.swp
+*.swo
+*~
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.idea/
+
+# Build logs
+*.log
+logs/
+
+# Test results
+TestResults/
+*.trx
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+.nuget/
+
+# ReSharper
+.resharper
+.resharper.user
+_ReSharper.*/
+*.resharper.user
+
+# JetBrains
+.idea/
+*.iml
+
+# Local environment files (optional - uncomment if desired)
+# appsettings.Local.json
+# appsettings.Development.json
+
+# Database backups
+*.bak
+*.mdf
+*.ldf
+
+# OS files
+.DS_Store
+Thumbs.db

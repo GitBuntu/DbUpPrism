@@ -11,7 +11,7 @@ BEGIN
         [DocumentSize] INT NOT NULL CHECK ([DocumentSize] > 0 AND [DocumentSize] < 52428800),
         [DocumentStoragePath] NVARCHAR(MAX) NOT NULL,
         [DocumentHash] VARCHAR(64) NOT NULL,
-        [Status] VARCHAR(50) NOT NULL DEFAULT 'pending' CHECK ([Status] IN ('pending', 'triaged', 'failed')),
+        [Status] VARCHAR(50) NOT NULL DEFAULT 'pending' CHECK ([Status] IN ('pending')),
         [SubmittedBy] NVARCHAR(255) NOT NULL,
         [SubmittedAt] DATETIME2 NOT NULL,
         [CreatedAt] DATETIME2 NOT NULL DEFAULT GETUTCDATE(),

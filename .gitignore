@@ -48,6 +48,7 @@ _ReSharper.*/
 *.iml
 
 # Local environment files (optional - uncomment if desired)
+appsettings.json
 # appsettings.Local.json
 # appsettings.Development.json
 

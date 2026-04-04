@@ -7,14 +7,15 @@ BEGIN
     CREATE TABLE [TriageRecord]
     (
         [TriageRecordId] UNIQUEIDENTIFIER PRIMARY KEY NOT NULL,
-        [ReferralId] UNIQUEIDENTIFIER NOT NULL UNIQUE FOREIGN KEY REFERENCES [Referral]([ReferralId]),
+        [ReferralId] UNIQUEIDENTIFIER NOT NULL UNIQUE,
         [Specialty] VARCHAR(50) NOT NULL CHECK ([Specialty] IN ('cardiology', 'orthopaedics', 'neurology', 'dermatology', 'general_medicine')),
         [Urgency] VARCHAR(50) NOT NULL CHECK ([Urgency] IN ('routine', 'soon', 'urgent')),
         [ExtractedFields] NVARCHAR(MAX) NOT NULL,
         [ClinicalSummary] NVARCHAR(500) NOT NULL CHECK (LEN([ClinicalSummary]) BETWEEN 1 AND 500),
         [CreatedAt] DATETIME2 NOT NULL DEFAULT GETUTCDATE(),
         [TriagedAt] DATETIME2 NOT NULL,
-        [ModifiedAt] DATETIME2 NOT NULL DEFAULT GETUTCDATE()
+        [ModifiedAt] DATETIME2 NOT NULL DEFAULT GETUTCDATE(),
+        CONSTRAINT [FK_TriageRecord_Referral] FOREIGN KEY ([ReferralId]) REFERENCES [Referral]([ReferralId])
     );
     
     -- Create indexes for common query patterns
